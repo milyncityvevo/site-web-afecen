@@ -1,0 +1,60 @@
+/* AFECEN Variables CSS */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Sleek Interface Colors */
+  --color-primary: #0A0F1D;       /* Slate Deep Charcoal / Obsidian */
+  --color-primary-dark: #050811;  /* Rich Obsidian Void */
+  --color-primary-light: #161F33; /* Dark Slate Blue */
+  
+  --color-secondary: #DFBA6B;     /* Champagne Gold / Satin Brass */
+  --color-secondary-dark: #B5934C;/* Deep Antique Gold */
+  --color-secondary-light: #F2D996;/* Bright Luminous Gold */
+  
+  --color-white: #FFFFFF;
+  --color-bg-light: #FAFBFD;      /* Luminous Ice White */
+  --color-bg-alt: #F1F5F9;        /* Soft Cool Slate Alternative */
+  
+  --color-text-dark: #0F172A;     /* Slate Dark Charcoal */
+  --color-text-muted: #64748B;    /* Muted Slate Grey */
+  --color-text-light: #FAFBFD;    /* Pure Luminous White text */
+  --color-border: #E2E8F0;        /* Fine Slate Border */
+  --color-border-dark: #1E293B;   /* Slate Border for dark modes */
+  
+  /* Fonts */
+  --font-heading: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', SFMono-Regular, monospace;
+  
+  /* Layout & Spacing */
+  --container-max-width: 1200px;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+  
+  /* Border Radius (Sleek Geometric Corners) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  /* Shadows (Sophisticated subtle lighting) */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 4px 20px -2px rgba(15, 23, 42, 0.04), 0 2px 8px -1px rgba(15, 23, 42, 0.02);
+  --shadow-lg: 0 16px 40px -10px rgba(15, 23, 42, 0.08), 0 4px 16px -4px rgba(15, 23, 42, 0.04);
+  --shadow-glass: 0 8px 32px 0 rgba(11, 15, 25, 0.03);
+  --shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.03);
+  
+  /* Transitions (Very smooth cubic-bezier) */
+  --transition-fast: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Header Height */
+  --header-height: 85px;
+  --header-height-scrolled: 75px;
+}

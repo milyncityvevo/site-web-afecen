@@ -1,0 +1,6 @@
+{
+  "name": "AFECEN",
+  "description": "AFECEN - Agence de Formation, Expertise et Conseils aux Entreprises. Présente à Montréal, Zurich, Dubaï et Singapour, AFECEN propose des services de conseil de haut niveau, ingénierie de formation et expertise opérationnelle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

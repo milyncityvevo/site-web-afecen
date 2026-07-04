@@ -1,0 +1,22 @@
+{
+  "short_name": "AFECEN",
+  "name": "AFECEN - Agence de Formation, Expertise et Conseils",
+  "description": "AFECEN propose des services haut de gamme de conseils en stratégie, ingénierie de formation et expertise opérationnelle.",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A2D54",
+  "theme_color": "#0A2D54",
+  "display": "standalone",
+  "orientation": "portrait"
+}

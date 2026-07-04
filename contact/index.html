@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contactez AFECEN | Bureaux Internationaux</title>
+  
+  <meta name="description" content="Prenez rendez-vous avec un de nos directeurs d'expertises à Montréal, Zurich, Dubaï ou Singapour. Formulaire de contact sécurisé d'affaires.">
+  <link rel="canonical" href="https://afecen.com/contact/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 80 A40 40 0 0 1 90 80' fill='none' stroke='%23D4AF37' stroke-width='6'/%3E%3Ctext x='15' y='75' font-family='sans-serif' font-size='22' font-weight='bold' fill='%230A2D54'%3EAF%3C/text%3E%3C/svg%3E">
+  
+  <!-- Master Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN / PRELOADER -->
+  <div class="preloader" id="preloader" role="status" aria-label="Chargement">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">AFECEN</div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="header" id="header" role="banner">
+    <div class="container header-container">
+      <a href="../index.html" class="logo-link" aria-label="AFECEN Accueil">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
+          <defs>
+            <mask id="header-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
+        </svg>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav" role="navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="nav-link">À propos</a></li>
+          <li><a href="../services/index.html" class="nav-link">Services</a></li>
+          <li><a href="../projects/index.html" class="nav-link">Projets</a></li>
+          <li><a href="../publications/index.html" class="nav-link">Publications</a></li>
+          <li><a href="../actualites/index.html" class="nav-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="nav-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <a href="../contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SUBPAGE HERO -->
+    <section class="hero-subpage" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200&auto=format&fit=crop&fm=webp');" aria-label="Bannière Contact">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <h1 class="hero-subpage-title">Entrons en Contact</h1>
+        <div class="breadcrumbs">
+          <a href="../index.html">Accueil</a>
+          <span class="separator"></span>
+          <span>Contact & Localisation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAIRE & CARTOGRAPHIE -->
+    <section class="section container" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <span class="section-subtitle">Disponibilité</span>
+        <h2 class="section-title" id="contact-heading">Planifier une séance d'audit</h2>
+        <p style="color: var(--color-text-muted);">Que vous soyez à Montréal, Zurich, Dubaï ou Singapour, nos consultants vous apportent des solutions d'une rigueur absolue.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- FORM COMPONENT -->
+        <div class="reveal reveal-left">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Nom complet / Raison Sociale <span style="color: var(--color-secondary-dark);">*</span></label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Ex: Jean Dupont / Société ACME" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Adresse e-mail corporative <span style="color: var(--color-secondary-dark);">*</span></label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="Ex: j.dupont@entreprise.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="office" class="form-label">Antenne AFECEN souhaitée <span style="color: var(--color-secondary-dark);">*</span></label>
+              <select id="office" name="office" class="form-control" required style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%230A2D54%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 15px top 50%; background-size: 10px auto;">
+                <option value="" disabled selected>Veuillez choisir un bureau</option>
+                <option value="montreal">Montréal (Siège)</option>
+                <option value="zurich">Zurich</option>
+                <option value="dubai">Dubaï</option>
+                <option value="singapour">Singapour</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Description de vos enjeux stratégiques <span style="color: var(--color-secondary-dark);">*</span></label>
+              <textarea id="message" name="message" class="form-control" rows="5" placeholder="Décrivez succinctement les processus à auditer ou le catalogue de formations à co-concevoir..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary ripple-btn" style="width: 100%;">Prendre contact maintenant</button>
+          </form>
+        </div>
+
+        <!-- COORDINATES & MAP -->
+        <div class="reveal reveal-right" style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+          <div style="background-color: var(--color-primary-dark); padding: var(--spacing-md); border-radius: var(--radius-md); color: var(--color-white); box-shadow: var(--shadow-sm);">
+            <h3 style="color: var(--color-secondary); font-size: 1.3rem; margin-bottom: 10px; font-weight: 700;">Coordonnées Globales</h3>
+            <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 10px;">
+            <strong>Adresse e-mail unique :</strong> <a href="mailto:contact@afecen.com" style="color: var(--color-secondary-light); text-decoration: underline;">contact@afecen.com</a></p>
+            <p style="font-size: 0.8rem; opacity: 0.85;">Nos secrétariats inter-bureaux assurent une gestion en continu de vos demandes d'audit opérationnel et de conseil.</p>
+          </div>
+
+          <!-- Leaflet / OpenStreetMap visual display mapping Crescent Street -->
+          <div style="border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid rgba(10,45,84,0.1); height: 260px;">
+            <iframe 
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-73.57962489128114%2C45.49651547847321%2C-73.57562489128114%2C45.49951547847321&amp;layer=mapnik&amp;marker=45.49801547847321%2C-73.57762489128114" 
+              style="border: 0; width: 100%; height: 100%;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              title="Localisation AFECEN Montréal, Crescent Street">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
+          <defs>
+            <mask id="footer-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
+        </svg>
+        <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+      </div>
+
+      <div>
+        <h4>L'Arborescence</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="footer-link">À propos</a></li>
+          <li><a href="../services/index.html" class="footer-link">Services</a></li>
+          <li><a href="../projects/index.html" class="footer-link">Projets</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Ressources</h4>
+        <ul class="footer-links">
+          <li><a href="../publications/index.html" class="footer-link">Publications</a></li>
+          <li><a href="../actualites/index.html" class="footer-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="footer-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Bulletin Mensuel</h4>
+        <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+          <div class="newsletter-group">
+            <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
+            <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AFECEN Group Inc. Tous droits réservés.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Mentions Légales</a>
+        <a href="#">Politique de Confidentialité</a>
+        <a href="#">Montréal - Zurich - Dubaï - Singapour</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/slider.js" defer></script>
+  <script src="../js/counter.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/filter.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+  <script src="../js/scroll.js" defer></script>
+
+</body>
+</html>

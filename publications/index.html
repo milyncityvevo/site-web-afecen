@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Publications & Livres Blancs | AFECEN</title>
+  
+  <meta name="description" content="Accédez à notre bibliothèque de rapports annuels, d'études macroéconomiques, de livres blancs sur l'ingénierie pédagogique et de guides stratégiques d'affaires.">
+  <link rel="canonical" href="https://afecen.com/publications/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 80 A40 40 0 0 1 90 80' fill='none' stroke='%23D4AF37' stroke-width='6'/%3E%3Ctext x='15' y='75' font-family='sans-serif' font-size='22' font-weight='bold' fill='%230A2D54'%3EAF%3C/text%3E%3C/svg%3E">
+  
+  <!-- Master Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN / PRELOADER -->
+  <div class="preloader" id="preloader" role="status" aria-label="Chargement">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">AFECEN</div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="header" id="header" role="banner">
+    <div class="container header-container">
+      <a href="../index.html" class="logo-link" aria-label="AFECEN Accueil">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
+          <defs>
+            <mask id="header-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
+        </svg>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav" role="navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="nav-link">À propos</a></li>
+          <li><a href="../services/index.html" class="nav-link">Services</a></li>
+          <li><a href="../projects/index.html" class="nav-link">Projets</a></li>
+          <li><a href="../publications/index.html" class="nav-link active">Publications</a></li>
+          <li><a href="../actualites/index.html" class="nav-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="nav-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="../contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SUBPAGE HERO -->
+    <section class="hero-subpage" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop&fm=webp');" aria-label="Bannière Publications">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <h1 class="hero-subpage-title">Notre Centre de Recherche</h1>
+        <div class="breadcrumbs">
+          <a href="../index.html">Accueil</a>
+          <span class="separator"></span>
+          <span>Analyses & Publications</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE DE RECHERCHE & LISTE -->
+    <section class="section container" aria-label="Publications de recherche">
+      <div class="section-header">
+        <span class="section-subtitle">Think Tank</span>
+        <h2 class="section-title">Livres Blancs & Rapports Stratégiques</h2>
+        <p style="color: var(--color-text-muted);">Explorez nos mémoires techniques et analyses sectorielles rédigés par notre comité scientifique et nos experts séniors.</p>
+      </div>
+
+      <!-- Search and Category Filter Toolbar -->
+      <div class="pub-toolbar">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" placeholder="Rechercher par mot-clé, auteur, thématique...">
+        </div>
+
+        <div class="pub-filter-wrap">
+          <button class="filter-btn pub-filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn pub-filter-btn" data-filter="rapport">Rapports</button>
+          <button class="filter-btn pub-filter-btn" data-filter="guide">Guides</button>
+          <button class="filter-btn pub-filter-btn" data-filter="livre_blanc">Livres Blancs</button>
+        </div>
+      </div>
+
+      <!-- Publications Rows (Search and Paginated dynamically via search.js) -->
+      <div class="publications-list">
+        
+        <!-- PUB 1 -->
+        <article class="pub-row" data-type="rapport">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Rapport Annuel</span>
+              <span class="pub-date">Mars 2026</span>
+            </div>
+            <h3 class="pub-row-title">L'impact de l'IA sur l'apprentissage organisationnel</h3>
+            <p class="pub-row-summary">Une analyse approfondie du déploiement des outils cognitifs d'intelligence artificielle pour l'adaptation rapide des compétences en entreprise.</p>
+            <div class="pub-author">Auteur : Dr. Malick Dao, PhD</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport d\'excellence lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+        <!-- PUB 2 -->
+        <article class="pub-row" data-type="guide">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Guide Pratique</span>
+              <span class="pub-date">Février 2026</span>
+            </div>
+            <h3 class="pub-row-title">Réussir son implantation d'affaires au Canada</h3>
+            <p class="pub-row-summary">Les clés indispensables de fiscalité, de droit des sociétés et d'adaptation interculturelle pour s'établir durablement à Montréal.</p>
+            <div class="pub-author">Auteur : Marc Delanoy & Consultants</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du guide d\'affaires lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+        <!-- PUB 3 -->
+        <article class="pub-row" data-type="rapport">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Rapport Opérations</span>
+              <span class="pub-date">Janvier 2026</span>
+            </div>
+            <h3 class="pub-row-title">La délocalisation logistique à l'ère post-crise</h3>
+            <p class="pub-row-summary">Comment restructurer ses flux physiques logistiques transatlantiques pour résister aux chocs inflationnistes et climatiques.</p>
+            <div class="pub-author">Auteur : Cabinet AFECEN Conseils</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport logistique lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+        <!-- PUB 4 -->
+        <article class="pub-row" data-type="livre_blanc">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Livre Blanc</span>
+              <span class="pub-date">Décembre 2025</span>
+            </div>
+            <h3 class="pub-row-title">L'ingénierie éducative comme levier de rétention des talents</h3>
+            <p class="pub-row-summary">Comment le sur-mesure pédagogique améliore la marque employeur et réduit l'attrition des cadres de haut vol de 20%.</p>
+            <div class="pub-author">Auteur : Eliana Mizeva (COO)</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du livre blanc éducatif lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+        <!-- PUB 5 -->
+        <article class="pub-row" data-type="guide">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Manuel Opérationnel</span>
+              <span class="pub-date">Octobre 2025</span>
+            </div>
+            <h3 class="pub-row-title">Optimiser son Lean Six Sigma pour le secteur tertiaire</h3>
+            <p class="pub-row-summary">Méthodologie détaillée pour adapter les protocoles industriels d'élimination de gaspillages aux flux administratifs.</p>
+            <div class="pub-author">Auteur : Consultants Opérations</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du manuel Lean lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+        <!-- PUB 6 -->
+        <article class="pub-row" data-type="rapport">
+          <div class="pub-details">
+            <div class="pub-meta-top">
+              <span class="pub-tag">Analyse Macro</span>
+              <span class="pub-date">Septembre 2025</span>
+            </div>
+            <h3 class="pub-row-title">Zurich face aux nouveaux hubs d'affaires d'Asie</h3>
+            <p class="pub-row-summary">Analyse comparative des forces réglementaires, de confidentialité et opérationnelles de l'écosystème financier helvétique.</p>
+            <div class="pub-author">Auteur : Marc Delanoy & Équipe Finance</div>
+          </div>
+          <div class="pub-actions">
+            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport comparatif lancé (Simulation).');">PDF</button>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Pagination Buttons (Handled via search.js) -->
+      <div class="pagination"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
+          <defs>
+            <mask id="footer-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
+        </svg>
+        <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+      </div>
+
+      <div>
+        <h4>L'Arborescence</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="footer-link">À propos</a></li>
+          <li><a href="../services/index.html" class="footer-link">Services</a></li>
+          <li><a href="../projects/index.html" class="footer-link">Projets</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Ressources</h4>
+        <ul class="footer-links">
+          <li><a href="../publications/index.html" class="footer-link">Publications</a></li>
+          <li><a href="../actualites/index.html" class="footer-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="footer-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Bulletin Mensuel</h4>
+        <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+          <div class="newsletter-group">
+            <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
+            <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AFECEN Group Inc. Tous droits réservés.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Mentions Légales</a>
+        <a href="#">Politique de Confidentialité</a>
+        <a href="#">Montréal - Zurich - Dubaï - Singapour</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/slider.js" defer></script>
+  <script src="../js/counter.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/filter.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+  <script src="../js/scroll.js" defer></script>
+
+</body>
+</html>

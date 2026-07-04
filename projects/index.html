@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Réalisations & Études de Cas | AFECEN</title>
+  
+  <meta name="description" content="Découvrez notre catalogue d'interventions stratégiques, audits opérationnels et programmes d'ingénierie éducative réussis pour nos clients internationaux.">
+  <link rel="canonical" href="https://afecen.com/projects/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 80 A40 40 0 0 1 90 80' fill='none' stroke='%23D4AF37' stroke-width='6'/%3E%3Ctext x='15' y='75' font-family='sans-serif' font-size='22' font-weight='bold' fill='%230A2D54'%3EAF%3C/text%3E%3C/svg%3E">
+  
+  <!-- Master Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN / PRELOADER -->
+  <div class="preloader" id="preloader" role="status" aria-label="Chargement">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">AFECEN</div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="header" id="header" role="banner">
+    <div class="container header-container">
+      <a href="../index.html" class="logo-link" aria-label="AFECEN Accueil">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
+          <defs>
+            <mask id="header-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
+        </svg>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav" role="navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="nav-link">À propos</a></li>
+          <li><a href="../services/index.html" class="nav-link">Services</a></li>
+          <li><a href="../projects/index.html" class="nav-link active">Projets</a></li>
+          <li><a href="../publications/index.html" class="nav-link">Publications</a></li>
+          <li><a href="../actualites/index.html" class="nav-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="nav-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="../contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SUBPAGE HERO -->
+    <section class="hero-subpage" style="background-image: url('https://images.unsplash.com/photo-1542744094-3a31f103e35f?q=80&w=1200&auto=format&fit=crop&fm=webp');" aria-label="Bannière Nos Projets">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <h1 class="hero-subpage-title">Études de Cas & Impacts</h1>
+        <div class="breadcrumbs">
+          <a href="../index.html">Accueil</a>
+          <span class="separator"></span>
+          <span>Projets d'Excellence</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS INTERACTIFS -->
+    <section class="section container" aria-label="Nos interventions">
+      <div class="section-header">
+        <span class="section-subtitle">Portfolio</span>
+        <h2 class="section-title">Découvrez nos réalisations concrètes</h2>
+        <p style="color: var(--color-text-muted);">Filtrez nos cas pratiques par domaine d'expertise pour mesurer la portée de notre rigueur méthodologique.</p>
+      </div>
+
+      <!-- Category Filter Navigation -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">Tout afficher</button>
+        <button class="filter-btn" data-filter="strategy">Conseil en Stratégie</button>
+        <button class="filter-btn" data-filter="expertise">Expertise Opérationnelle</button>
+        <button class="filter-btn" data-filter="training">Ingénierie de Formation</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="projects-grid">
+        <!-- PROJET 1 -->
+        <article class="project-card" data-category="strategy">
+          <div class="project-img-wrap">
+            <span class="project-category">Stratégie</span>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Expansion transatlantique SaaS" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Expansion Transatlantique</h3>
+            <p class="project-desc">Déploiement stratégique complet d'un éditeur de logiciels de gestion des flux logistiques de l'Europe vers le Canada (Montréal).</p>
+            <span class="project-meta">Client : Fret-Tech Corporation, 2025</span>
+          </div>
+        </article>
+
+        <!-- PROJET 2 -->
+        <article class="project-card" data-category="expertise">
+          <div class="project-img-wrap">
+            <span class="project-category">Expertise</span>
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Refonte d'une supply chain" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Refonte de Supply Chain</h3>
+            <p class="project-desc">Audit des goulots d'étranglement et restructuration des flux de stockage pour un distributeur majeur européen.</p>
+            <span class="project-meta">Client : Euro-Logistics Group, 2026</span>
+          </div>
+        </article>
+
+        <!-- PROJET 3 -->
+        <article class="project-card" data-category="training">
+          <div class="project-img-wrap">
+            <span class="project-category">Formation</span>
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Cursus de management sur-mesure" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Académie du Leadership</h3>
+            <p class="project-desc">Conception de modules de formation certifiants et co-validés pour dynamiser l'agilité décisionnelle des directeurs d'agence.</p>
+            <span class="project-meta">Client : Bank of Emirates, Dubaï</span>
+          </div>
+        </article>
+
+        <!-- PROJET 4 -->
+        <article class="project-card" data-category="expertise">
+          <div class="project-img-wrap">
+            <span class="project-category">Expertise</span>
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Digitalisation de processus industriels" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Digitalisation Industrielle</h3>
+            <p class="project-desc">Accompagnement technologique pour l'intégration de jumeaux numériques et de flux automatisés au sein d'une usine mécanique.</p>
+            <span class="project-meta">Client : Méca-West Québec, 2025</span>
+          </div>
+        </article>
+
+        <!-- PROJET 5 -->
+        <article class="project-card" data-category="strategy">
+          <div class="project-img-wrap">
+            <span class="project-category">Stratégie</span>
+            <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Diagnostic financier et restructuration d'affaires" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Restructuration Financière</h3>
+            <p class="project-desc">Diagnostic de rentabilité et redéfinition des priorités d'investissement d'un groupe pharmaceutique en crise de croissance.</p>
+            <span class="project-meta">Client : SwissPharma Partners, Zurich</span>
+          </div>
+        </article>
+
+        <!-- PROJET 6 -->
+        <article class="project-card" data-category="training">
+          <div class="project-img-wrap">
+            <span class="project-category">Formation</span>
+            <img src="https://images.unsplash.com/photo-1542744094-3a31f103e35f?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Étude de cas : Plan de requalification des cadres informatiques" class="project-img" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Requalification Tech</h3>
+            <p class="project-desc">Parcours d'acculturation et de perfectionnement intensif sur l'intelligence artificielle pour 80 ingénieurs réseaux.</p>
+            <span class="project-meta">Client : Singapour Networks Ltd</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
+          <defs>
+            <mask id="footer-logo-mask">
+              <rect x="0" y="0" width="160" height="50" fill="white" />
+              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
+              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
+            </mask>
+          </defs>
+          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
+          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
+        </svg>
+        <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+      </div>
+
+      <div>
+        <h4>L'Arborescence</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html" class="footer-link">Accueil</a></li>
+          <li><a href="../about/index.html" class="footer-link">À propos</a></li>
+          <li><a href="../services/index.html" class="footer-link">Services</a></li>
+          <li><a href="../projects/index.html" class="footer-link">Projets</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Ressources</h4>
+        <ul class="footer-links">
+          <li><a href="../publications/index.html" class="footer-link">Publications</a></li>
+          <li><a href="../actualites/index.html" class="footer-link">Actualités</a></li>
+          <li><a href="../formations/index.html" class="footer-link">Formations</a></li>
+          <li><a href="../contact/index.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Bulletin Mensuel</h4>
+        <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+          <div class="newsletter-group">
+            <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
+            <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AFECEN Group Inc. Tous droits réservés.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Mentions Légales</a>
+        <a href="#">Politique de Confidentialité</a>
+        <a href="#">Montréal - Zurich - Dubaï - Singapour</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/slider.js" defer></script>
+  <script src="../js/counter.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/filter.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+  <script src="../js/scroll.js" defer></script>
+
+</body>
+</html>
