@@ -27,28 +27,8 @@
   <header class="header" id="header" role="banner">
     <div class="container header-container">
       <a href="../index.html" class="logo-link" aria-label="AFECEN Accueil">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
-          <defs>
-            <mask id="header-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <img src="../assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="brand-logo-img">
       </a>
-
-      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
 
       <nav class="nav" id="nav" role="navigation">
         <ul class="nav-list">
@@ -63,6 +43,21 @@
         </ul>
         <a href="../contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
       </nav>
+
+      <div class="header-right">
+        <!-- Language Switcher Component -->
+        <div class="lang-switcher-header" role="group" aria-label="Changer de langue / Switch language">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-label="Passer en Français" title="Français">FR</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-label="Switch to English" title="English">EN</button>
+        </div>
+
+        <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -103,7 +98,7 @@
               <strong>Public :</strong> Cadres Dirigeants & VP<br>
               <strong>Lieu :</strong> Montréal / En distanciel
             </div>
-            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="alert('Demande de pré-inscription pour Gouvernance & IA reçue. Notre pôle pédagogique prendra contact sous 48h !');">Se pré-inscrire</button>
+            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="if (window.showAfecenToast) window.showAfecenToast('Demande de pré-inscription pour Gouvernance & IA reçue. Notre pôle pédagogique prendra contact sous 48h !', 'Pre-registration request for Governance & AI received. Our academic team will contact you within 48h!');">Se pré-inscrire</button>
           </div>
         </article>
 
@@ -120,7 +115,7 @@
               <strong>Public :</strong> Ingénieurs, Chefs de Projet<br>
               <strong>Lieu :</strong> Zurich / Singapour / Hybride
             </div>
-            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="alert('Demande de pré-inscription pour Lean Six Sigma reçue. Notre pôle pédagogique prendra contact sous 48h !');">Se pré-inscrire</button>
+            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="if (window.showAfecenToast) window.showAfecenToast('Demande de pré-inscription pour Lean Six Sigma reçue. Notre pôle pédagogique prendra contact sous 48h !', 'Pre-registration request for Lean Six Sigma received. Our academic team will contact you within 48h!');">Se pré-inscrire</button>
           </div>
         </article>
 
@@ -137,7 +132,7 @@
               <strong>Public :</strong> Managers Senior, Repreneurs<br>
               <strong>Lieu :</strong> Dubaï / En distanciel
             </div>
-            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="alert('Demande de pré-inscription pour Management Transatlantique reçue. Notre pôle pédagogique prendra contact sous 48h !');">Se pré-inscrire</button>
+            <button class="btn btn-primary ripple-btn" style="width: 100%;" onclick="if (window.showAfecenToast) window.showAfecenToast('Demande de pré-inscription pour Management Transatlantique reçue. Notre pôle pédagogique prendra contact sous 48h !', 'Pre-registration request for Transatlantic Management received. Our academic team will contact you within 48h!');">Se pré-inscrire</button>
           </div>
         </article>
 
@@ -149,22 +144,29 @@
   <footer class="footer" role="contentinfo">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
-          <defs>
-            <mask id="footer-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <a href="../index.html" aria-label="AFECEN Accueil">
+          <img src="../assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="footer-logo-img">
+        </a>
         <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+        <div class="footer-social-links" aria-label="Réseaux sociaux AFECEN">
+          <a href="https://x.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (anciennement Twitter) AFECEN" title="X (anciennement Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram AFECEN" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn AFECEN" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
       </div>
 
       <div>
@@ -190,7 +192,7 @@
       <div>
         <h4>Bulletin Mensuel</h4>
         <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+        <form class="newsletter-form" onsubmit="event.preventDefault(); if (window.showAfecenToast) window.showAfecenToast('Merci de votre inscription à notre newsletter d\'expertises !', 'Thank you for subscribing to our expertise newsletter!'); this.reset();">
           <div class="newsletter-group">
             <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
             <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
@@ -208,6 +210,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- FLOATING LANGUAGE SWITCHER ALONG PAGE -->
+  <div class="lang-switcher-floating" id="floating-lang-switcher" role="group" aria-label="Changer la langue / Switch language">
+    <button type="button" class="lang-btn active" data-lang="fr" title="Français" aria-label="Passer en Français">FR</button>
+    <button type="button" class="lang-btn" data-lang="en" title="English" aria-label="Switch to English">EN</button>
+  </div>
 
   <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>

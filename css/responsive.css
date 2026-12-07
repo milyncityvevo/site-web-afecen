@@ -33,15 +33,9 @@
 }
 
 /* ==========================================================================
-   LAPTOPS & LARGE TABLETS (Max-width: 992px)
+   LAPTOPS & TABLETS NAVIGATION COLLAPSE (Max-width: 1120px)
    ========================================================================== */
-@media (max-width: 992px) {
-  :root {
-    --container-max-width: 720px;
-    --spacing-lg: 3rem;
-    --header-height: 70px;
-  }
-  
+@media (max-width: 1120px) {
   /* Navigation Collapse */
   .burger {
     display: flex; /* Displays mobile hamburger toggle */
@@ -58,6 +52,7 @@
     justify-content: flex-start;
     padding: var(--spacing-lg) var(--spacing-md);
     gap: 1.5rem;
+    overflow-y: auto;
     transform: translateX(100%);
     transition: transform var(--transition-normal);
     z-index: 999;
@@ -71,14 +66,14 @@
   
   .nav-list {
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 1.25rem;
     width: 100%;
     text-align: center;
   }
   
   .nav-link {
-    font-size: 1.2rem;
-    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.88);
   }
   
   .nav-link:hover, .nav-link.active {
@@ -96,6 +91,17 @@
   .nav-btn:hover {
     background-color: var(--color-secondary) !important;
     color: var(--color-primary-dark) !important;
+  }
+}
+
+/* ==========================================================================
+   LARGE TABLETS LAYOUT GRIDS (Max-width: 992px)
+   ========================================================================== */
+@media (max-width: 992px) {
+  :root {
+    --container-max-width: 720px;
+    --spacing-lg: 3rem;
+    --header-height: 70px;
   }
   
   /* Grids adjustments */

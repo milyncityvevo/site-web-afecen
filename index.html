@@ -47,7 +47,7 @@
     "alternateName": "Agence de Formation, Expertise et Conseils aux Entreprises",
     "description": "Cabinet premium de conseil stratégique, ingénierie de formation professionnelle et conseils aux entreprises.",
     "url": "https://afecen.com/",
-    "logo": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=300",
+    "logo": "assets/aistudio/afecen-logo_4a3717c5.jpg",
     "foundingDate": "2020",
     "address": {
       "@type": "PostalAddress",
@@ -77,29 +77,8 @@
   <header class="header" id="header" role="banner">
     <div class="container header-container">
       <a href="index.html" class="logo-link" aria-label="AFECEN Accueil">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
-          <defs>
-            <mask id="header-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <img src="assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="brand-logo-img">
       </a>
-
-      <!-- Burger Menu Icon for Mobile -->
-      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
 
       <!-- Nav List -->
       <nav class="nav" id="nav" role="navigation">
@@ -115,6 +94,22 @@
         </ul>
         <a href="contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
       </nav>
+
+      <div class="header-right">
+        <!-- Language Switcher Component -->
+        <div class="lang-switcher-header" role="group" aria-label="Changer de langue / Switch language">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-label="Passer en Français" title="Français">FR</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-label="Switch to English" title="English">EN</button>
+        </div>
+
+        <!-- Burger Menu Icon for Mobile -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -370,50 +365,156 @@
     <section class="section" style="padding: var(--spacing-md) 0; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);" aria-label="Nos partenaires corporatifs">
       <div class="ticker-wrap">
         <div class="ticker-content">
-          <!-- Logo Item 1 -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Mckinsey Co</text>
+          <!-- Logo 1: McKinsey & Company -->
+          <div class="partner-logo-item" title="McKinsey & Company">
+            <svg viewBox="0 0 170 38" aria-label="Logo McKinsey & Company" role="img">
+              <path d="M12 28V10h4.2l5.3 11 5.3-11H31v18h-3.6V15.2l-4.5 9.4h-2.4l-4.5-9.4V28H12z" fill="#0A2D54" />
+              <circle cx="36" cy="26" r="2.2" fill="#D4AF37" />
+              <text x="44" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" letter-spacing="-0.2" fill="#0A2D54">McKinsey<tspan font-weight="300" font-size="11" fill="#718096">&Company</tspan></text>
             </svg>
           </div>
-          <!-- Logo Item 2 -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Deloitte</text>
+          <!-- Logo 2: Deloitte -->
+          <div class="partner-logo-item" title="Deloitte">
+            <svg viewBox="0 0 150 38" aria-label="Logo Deloitte" role="img">
+              <text x="6" y="25" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="22" letter-spacing="-0.8" fill="#0A2D54">Deloitte</text>
+              <circle cx="95" cy="23.5" r="3.8" fill="#86BC25" />
             </svg>
           </div>
-          <!-- Logo Item 3 -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Goldman Sachs</text>
+          <!-- Logo 3: Goldman Sachs -->
+          <div class="partner-logo-item" title="Goldman Sachs">
+            <svg viewBox="0 0 175 38" aria-label="Logo Goldman Sachs" role="img">
+              <rect x="4" y="6" width="28" height="26" rx="4" fill="#002B49" />
+              <text x="8.5" y="24" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#FFFFFF" letter-spacing="-0.5">GS</text>
+              <text x="38" y="24" font-family="Georgia, serif" font-weight="bold" font-size="13" letter-spacing="0.2" fill="#002B49">Goldman Sachs</text>
             </svg>
           </div>
-          <!-- Logo Item 4 -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Swiss Re</text>
+          <!-- Logo 4: Swiss Re -->
+          <div class="partner-logo-item" title="Swiss Re">
+            <svg viewBox="0 0 155 38" aria-label="Logo Swiss Re" role="img">
+              <g transform="translate(4, 7)" fill="none" stroke="#0A2D54" stroke-width="2.5">
+                <circle cx="12" cy="12" r="10.5" />
+                <path d="M 5 12 A 7 7 0 0 1 19 12" />
+                <path d="M 12 1.5 A 10.5 10.5 0 0 1 12 22.5" />
+              </g>
+              <text x="36" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="15" letter-spacing="0.5" fill="#0A2D54">Swiss Re</text>
             </svg>
           </div>
-          <!-- Logo Item 5 -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Emirates Bank</text>
+          <!-- Logo 5: Emirates NBD -->
+          <div class="partner-logo-item" title="Emirates NBD">
+            <svg viewBox="0 0 165 38" aria-label="Logo Emirates NBD" role="img">
+              <polygon points="16,6 26,22 18,32 8,16" fill="#0A2D54" />
+              <polygon points="26,22 34,10 28,6 20,18" fill="#D4AF37" />
+              <text x="40" y="20" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" letter-spacing="-0.3" fill="#0A2D54">Emirates NBD</text>
+              <text x="40" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="8" letter-spacing="1" fill="#718096">بنك الإمارات دبي الوطني</text>
             </svg>
           </div>
-          <!-- Duplicate to make ticker infinite -->
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Mckinsey Co</text>
+          <!-- Logo 6: BNP Paribas -->
+          <div class="partner-logo-item" title="BNP Paribas">
+            <svg viewBox="0 0 165 38" aria-label="Logo BNP Paribas" role="img">
+              <rect x="4" y="6" width="26" height="26" rx="4" fill="#00915A" />
+              <path d="M10 24 L14 18 L19 14 L24 10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" />
+              <polygon points="23,9 25,12 22,12" fill="#FFFFFF" />
+              <circle cx="12" cy="22" r="1.5" fill="#FFFFFF" />
+              <circle cx="16" cy="17" r="1.5" fill="#FFFFFF" />
+              <circle cx="20" cy="13" r="1.5" fill="#FFFFFF" />
+              <text x="36" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" letter-spacing="0.4" fill="#00915A">BNP PARIBAS</text>
             </svg>
           </div>
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Deloitte</text>
+          <!-- Logo 7: UBS -->
+          <div class="partner-logo-item" title="UBS">
+            <svg viewBox="0 0 145 38" aria-label="Logo UBS" role="img">
+              <g transform="translate(6, 8)" stroke="#D00000" stroke-width="2" fill="none" stroke-linecap="round">
+                <path d="M2 11h18M11 2v18" />
+                <circle cx="5" cy="5" r="2.5" />
+                <circle cx="17" cy="5" r="2.5" />
+                <circle cx="5" cy="17" r="2.5" />
+              </g>
+              <text x="36" y="24.5" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="19" letter-spacing="1" fill="#1A202C">UBS</text>
             </svg>
           </div>
-          <div class="partner-logo-item">
-            <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg" fill="currentColor" color="#0A2D54">
-              <text x="5" y="20" font-family="sans-serif" font-weight="bold" font-size="14">Goldman Sachs</text>
+          <!-- Logo 8: PwC -->
+          <div class="partner-logo-item" title="PwC">
+            <svg viewBox="0 0 135 38" aria-label="Logo PwC" role="img">
+              <g transform="translate(6, 8)">
+                <rect x="0" y="8" width="8" height="8" fill="#E0301E" />
+                <rect x="8" y="0" width="8" height="8" fill="#EB8C00" />
+                <rect x="8" y="8" width="8" height="8" fill="#D04A02" />
+                <rect x="16" y="8" width="8" height="8" fill="#DC6900" />
+              </g>
+              <text x="38" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" letter-spacing="-0.5" fill="#2D3748">pwc</text>
+            </svg>
+          </div>
+
+          <!-- Duplicate Set for Seamless Infinite Ticker -->
+          <div class="partner-logo-item" title="McKinsey & Company">
+            <svg viewBox="0 0 170 38" aria-label="Logo McKinsey & Company" role="img">
+              <path d="M12 28V10h4.2l5.3 11 5.3-11H31v18h-3.6V15.2l-4.5 9.4h-2.4l-4.5-9.4V28H12z" fill="#0A2D54" />
+              <circle cx="36" cy="26" r="2.2" fill="#D4AF37" />
+              <text x="44" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" letter-spacing="-0.2" fill="#0A2D54">McKinsey<tspan font-weight="300" font-size="11" fill="#718096">&Company</tspan></text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="Deloitte">
+            <svg viewBox="0 0 150 38" aria-label="Logo Deloitte" role="img">
+              <text x="6" y="25" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="22" letter-spacing="-0.8" fill="#0A2D54">Deloitte</text>
+              <circle cx="95" cy="23.5" r="3.8" fill="#86BC25" />
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="Goldman Sachs">
+            <svg viewBox="0 0 175 38" aria-label="Logo Goldman Sachs" role="img">
+              <rect x="4" y="6" width="28" height="26" rx="4" fill="#002B49" />
+              <text x="8.5" y="24" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#FFFFFF" letter-spacing="-0.5">GS</text>
+              <text x="38" y="24" font-family="Georgia, serif" font-weight="bold" font-size="13" letter-spacing="0.2" fill="#002B49">Goldman Sachs</text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="Swiss Re">
+            <svg viewBox="0 0 155 38" aria-label="Logo Swiss Re" role="img">
+              <g transform="translate(4, 7)" fill="none" stroke="#0A2D54" stroke-width="2.5">
+                <circle cx="12" cy="12" r="10.5" />
+                <path d="M 5 12 A 7 7 0 0 1 19 12" />
+                <path d="M 12 1.5 A 10.5 10.5 0 0 1 12 22.5" />
+              </g>
+              <text x="36" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="15" letter-spacing="0.5" fill="#0A2D54">Swiss Re</text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="Emirates NBD">
+            <svg viewBox="0 0 165 38" aria-label="Logo Emirates NBD" role="img">
+              <polygon points="16,6 26,22 18,32 8,16" fill="#0A2D54" />
+              <polygon points="26,22 34,10 28,6 20,18" fill="#D4AF37" />
+              <text x="40" y="20" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" letter-spacing="-0.3" fill="#0A2D54">Emirates NBD</text>
+              <text x="40" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="8" letter-spacing="1" fill="#718096">بنك الإمارات دبي الوطني</text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="BNP Paribas">
+            <svg viewBox="0 0 165 38" aria-label="Logo BNP Paribas" role="img">
+              <rect x="4" y="6" width="26" height="26" rx="4" fill="#00915A" />
+              <path d="M10 24 L14 18 L19 14 L24 10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" />
+              <polygon points="23,9 25,12 22,12" fill="#FFFFFF" />
+              <circle cx="12" cy="22" r="1.5" fill="#FFFFFF" />
+              <circle cx="16" cy="17" r="1.5" fill="#FFFFFF" />
+              <circle cx="20" cy="13" r="1.5" fill="#FFFFFF" />
+              <text x="36" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" letter-spacing="0.4" fill="#00915A">BNP PARIBAS</text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="UBS">
+            <svg viewBox="0 0 145 38" aria-label="Logo UBS" role="img">
+              <g transform="translate(6, 8)" stroke="#D00000" stroke-width="2" fill="none" stroke-linecap="round">
+                <path d="M2 11h18M11 2v18" />
+                <circle cx="5" cy="5" r="2.5" />
+                <circle cx="17" cy="5" r="2.5" />
+                <circle cx="5" cy="17" r="2.5" />
+              </g>
+              <text x="36" y="24.5" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="19" letter-spacing="1" fill="#1A202C">UBS</text>
+            </svg>
+          </div>
+          <div class="partner-logo-item" title="PwC">
+            <svg viewBox="0 0 135 38" aria-label="Logo PwC" role="img">
+              <g transform="translate(6, 8)">
+                <rect x="0" y="8" width="8" height="8" fill="#E0301E" />
+                <rect x="8" y="0" width="8" height="8" fill="#EB8C00" />
+                <rect x="8" y="8" width="8" height="8" fill="#D04A02" />
+                <rect x="16" y="8" width="8" height="8" fill="#DC6900" />
+              </g>
+              <text x="38" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" letter-spacing="-0.5" fill="#2D3748">pwc</text>
             </svg>
           </div>
         </div>
@@ -426,45 +527,110 @@
         <div class="section-header">
           <span class="section-subtitle">FAQ</span>
           <h2 class="section-title" id="faq-title">Questions fréquentes</h2>
-          <p style="color: var(--color-text-muted);">Des réponses claires à vos questions sur notre positionnement et notre fonctionnement.</p>
+          <p style="color: var(--color-text-muted);">Des réponses claires et détaillées à vos questions sur notre positionnement, nos méthodes et notre accompagnement d'élite.</p>
         </div>
 
         <div class="faq-container">
-          <!-- FAQ 1 -->
-          <div class="faq-item reveal reveal-up delay-1">
-            <button class="faq-trigger" aria-expanded="false">
+          <!-- FAQ 1 (Active by default) -->
+          <div class="faq-item active">
+            <button class="faq-trigger" aria-expanded="true">
               <span>Dans quels secteurs d'activité l'AFECEN intervient-elle principalement ?</span>
               <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-content">
               <div class="faq-content-inner">
-                AFECEN intervient sur de multiples industries à forte valeur ajoutée, notamment la finance, la technologie, l'énergie, les services aux entreprises et les filières industrielles avancées. Notre adaptabilité réside dans notre méthode d'audit et notre maîtrise transversale des enjeux stratégiques et opérationnels.
+                L'AFECEN intervient auprès d'organisations de premier plan dans des secteurs à haute intensité technologique et réglementaire : services financiers & bancaires, technologies de pointe & IA, énergie & infrastructures, santé & pharmaceutique, ainsi que dans le secteur manufacturier avancé. Notre méthodologie d'audit hybride permet d'adapter nos diagnostics stratégiques et nos référentiels de formation aux contraintes réglementaires propres à chaque juridiction (Amérique du Nord, Union Européenne, Moyen-Orient, Asie).
               </div>
             </div>
           </div>
 
           <!-- FAQ 2 -->
-          <div class="faq-item reveal reveal-up delay-2">
+          <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
-              <span>Comment s'articule votre présence transatlantique ?</span>
+              <span>Comment s'articule votre présence transatlantique entre Montréal, Zurich, Dubaï et Singapour ?</span>
               <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-content">
               <div class="faq-content-inner">
-                Notre siège social est implanté à Montréal (Canada), et nous disposons d'antennes à Zurich (Suisse) pour desservir le continent européen, ainsi qu'à Dubaï et Singapour pour les opportunités en Asie et au Moyen-Orient. Nos experts collaborent en continu pour offrir des plans de transition multi-zones d'une fluidité parfaite.
+                Notre siège mondial est établi à Montréal (1411 rue Crescent), plaque tournante de notre gouvernance et de notre pôle d'ingénierie éducative pour l'Amérique du Nord. Notre antenne de Zurich pilote nos mandats stratégiques et financiers au sein de l'espace européen et suisse. Nos bureaux de Dubaï (Marina Plaza) et de Singapour (Marina Bay Sands) assurent la coordination opérationnelle continue sur les fuseaux horaires du Moyen-Orient et de l'Asie-Pacifique. Cette architecture 'Follow the Sun' garantit à nos clients une réactivité sous 24h et un pilotage international sans discontinuité.
               </div>
             </div>
           </div>
 
           <!-- FAQ 3 -->
-          <div class="faq-item reveal reveal-up delay-3">
+          <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
-              <span>Vos formations professionnelles ouvrent-elles droit à des certifications ?</span>
+              <span>Vos formations professionnelles ouvrent-elles droit à des certifications reconnues ?</span>
               <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-content">
               <div class="faq-content-inner">
-                Oui, toutes nos formations de perfectionnement sont construites en partenariat avec des universités et des organismes certificateurs d'élite, respectant les normes de l'ingénierie éducative canadienne et européenne (système de crédits et attestations officielles).
+                Oui. Tous les cursus élaborés par notre pôle Ingénierie de Formation répondent aux normes d'excellence académique les plus exigeantes. En partenariat avec des universités, des grandes écoles et des instituts de certification internationaux, nos parcours attribuent des unités de formation continue (CEU/UFC) et des certifications professionnelles reconnues par les ordres professionnels et les organismes paritaires au Canada, en Suisse et dans l'Union Européenne.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Quelle est la durée moyenne d'une mission de conseil stratégique ou d'audit opérationnel ?</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                La temporalité s'adapte à la criticité de vos objectifs : un diagnostic flash ou un audit de pré-implantation s'effectue généralement sous 3 à 4 semaines avec remise d'un rapport exécutif complet. Les missions de transformation organisationnelle approfondie, de refonte de chaîne logistique ou d'accompagnement à l'expansion transatlantique s'échelonnent quant à elles sur 3 à 9 mois, rythmées par des revues de projet bimensuelles et des indicateurs de performance (KPIs) mesurables.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Comment se déroule la première consultation et comment solliciter vos associés ?</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                Nous offrons une première séance d'évaluation stratégique de 45 minutes, confidentielle et sans engagement, avec l'un de nos directeurs associés. Cette séance permet d'auditer vos priorités, d'évaluer la faisabilité opérationnelle de votre projet et de vous proposer une feuille de route chiffrée. Vous pouvez réserver votre créneau directement via notre formulaire en ligne ou par courriel à contact@afecen.com.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Comment garantissez-vous la confidentialité des dossiers et des données d'entreprise ?</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                La confidentialité absolue constitue le fondement même de notre réputation. Avant tout échange de données sensibles ou d'informations financières, nous signons un accord de non-divulgation bilatéral (NDA) rigoureux conforme aux standards juridiques canadiens, suisses et européens. L'ensemble des documents d'audit et des plans stratégiques est sécurisé selon les protocoles de chiffrement les plus stricts.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 7 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Les formations d'AFECEN sont-elles éligibles à des aides financières et crédits d'impôt ?</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                Absolument. Au Québec et au Canada, nos formations sont éligibles à la Loi favorisant le développement et la reconnaissance des compétences de la main-d'œuvre (règle du 1%) ainsi qu'aux subventions d'Emploi-Québec. En Europe, nos cursus s'inscrivent dans le cadre des plans de développement des compétences et des financements OPCO. Nos conseillers vous assistent gracieusement dans le montage de vos dossiers administratifs pour optimiser votre prise en charge.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 8 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Quelle est votre valeur ajoutée par rapport aux cabinets de conseil généralistes traditionnels ?</span>
+              <svg class="faq-icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                L'AFECEN conjugue la rigueur analytique des plus grands cabinets mondiaux et l'agilité entrepreneuriale d'une équipe de direction accessible. Nous ne nous contentons pas de produire des rapports théoriques : nos associés interviennent directement sur le terrain aux côtés de vos équipes pour animer les formations, piloter le déploiement opérationnel et mesurer le retour sur investissement concret à chaque étape.
               </div>
             </div>
           </div>
@@ -509,9 +675,25 @@
             </p>
           </div>
 
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="LinkedIn AFECEN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-            <a href="#" class="social-btn" aria-label="Twitter AFECEN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <!-- EXACT 3 SOCIAL LOGOS: X (formerly Twitter), Instagram, LinkedIn -->
+          <div class="social-links" aria-label="Réseaux sociaux AFECEN">
+            <a href="https://x.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (anciennement Twitter) AFECEN" title="X (anciennement Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram AFECEN" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn AFECEN" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
           </div>
         </div>
 
@@ -565,22 +747,29 @@
     <div class="container footer-grid">
       <!-- Col 1 -->
       <div class="footer-brand">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
-          <defs>
-            <mask id="footer-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <a href="index.html" aria-label="AFECEN Accueil">
+          <img src="assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="footer-logo-img">
+        </a>
         <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+        <div class="footer-social-links" aria-label="Réseaux sociaux AFECEN">
+          <a href="https://x.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (anciennement Twitter) AFECEN" title="X (anciennement Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram AFECEN" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn AFECEN" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
       </div>
 
       <!-- Col 2 -->
@@ -609,7 +798,7 @@
       <div>
         <h4>Bulletin Mensuel</h4>
         <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+        <form class="newsletter-form" onsubmit="event.preventDefault(); if (window.showAfecenToast) window.showAfecenToast('Merci de votre inscription à notre newsletter d\'expertises !', 'Thank you for subscribing to our expertise newsletter!'); this.reset();">
           <div class="newsletter-group">
             <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
             <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
@@ -628,6 +817,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- FLOATING LANGUAGE SWITCHER ALONG PAGE -->
+  <div class="lang-switcher-floating" id="floating-lang-switcher" role="group" aria-label="Changer la langue / Switch language">
+    <button type="button" class="lang-btn active" data-lang="fr" title="Français" aria-label="Passer en Français">FR</button>
+    <button type="button" class="lang-btn" data-lang="en" title="English" aria-label="Switch to English">EN</button>
+  </div>
 
   <!-- BACK TO TOP BUTTON -->
   <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut de la page">

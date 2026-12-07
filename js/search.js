@@ -57,9 +57,14 @@ function initPublicationsSearch() {
     if (pageItems.length === 0) {
       // Show empty message
       let emptyMsg = pubList.querySelector('.empty-search-msg');
+      const isEn = localStorage.getItem('afecen-lang') === 'en';
+      const frText = 'Aucun document ne correspond à vos critères de recherche.';
+      const enText = 'No documents match your search criteria.';
       if (!emptyMsg) {
         emptyMsg = document.createElement('div');
         emptyMsg.className = 'empty-search-msg';
+        emptyMsg.setAttribute('data-fr-text', frText);
+        emptyMsg.setAttribute('data-en-text', enText);
         emptyMsg.style.cssText = `
           text-align: center;
           padding: 40px;
@@ -67,9 +72,10 @@ function initPublicationsSearch() {
           font-family: var(--font-heading);
           font-size: 1.1rem;
         `;
-        emptyMsg.textContent = 'Aucun document ne correspond à vos critères de recherche.';
+        emptyMsg.textContent = isEn ? enText : frText;
         pubList.appendChild(emptyMsg);
       } else {
+        emptyMsg.textContent = isEn ? enText : frText;
         emptyMsg.style.display = 'block';
       }
     } else {
@@ -158,4 +164,91 @@ function initPublicationsSearch() {
 
   // Initial Run
   displayPage(1, pubRows);
+  
+  // Initialize Publications PDF Download Modal
+  initPublicationModal();
+}
+
+function initPublicationModal() {
+  const modal = document.getElementById('pub-download-modal');
+  if (!modal) return;
+
+  const closeBtn = document.getElementById('pub-modal-close');
+  const okBtn = document.getElementById('pub-modal-ok');
+  const form = document.getElementById('pub-download-form');
+  const emailInput = document.getElementById('pub-modal-email');
+  const docNameEl = document.getElementById('pub-modal-doc-name');
+  const successState = document.getElementById('pub-modal-success');
+  const sentEmailEl = document.getElementById('pub-modal-sent-email');
+
+  function openModal(docTitle) {
+    if (docNameEl) docNameEl.textContent = docTitle || 'Document AFECEN';
+    if (form) {
+      form.reset();
+      form.style.display = 'flex';
+    }
+    if (successState) {
+      successState.style.display = 'none';
+    }
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    // Auto-focus email input after animation
+    setTimeout(() => {
+      if (emailInput) emailInput.focus();
+    }, 150);
+  }
+
+  function closeModal() {
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  // Delegate click for download buttons (works even after search/pagination re-renders)
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.pub-download-btn');
+    if (btn) {
+      e.preventDefault();
+      const docTitle = btn.closest('.pub-row')?.querySelector('.pub-row-title')?.textContent?.trim() ||
+                       btn.getAttribute('data-pub-title');
+      openModal(docTitle);
+    }
+  });
+
+  // Close button handlers
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (okBtn) okBtn.addEventListener('click', closeModal);
+
+  // Close on backdrop click
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('active')) {
+      closeModal();
+    }
+  });
+
+  // Handle Form Submission
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = emailInput ? emailInput.value.trim() : '';
+      if (!email || !email.includes('@')) {
+        if (emailInput) emailInput.focus();
+        return;
+      }
+
+      if (sentEmailEl) sentEmailEl.textContent = email;
+      form.style.display = 'none';
+      if (successState) successState.style.display = 'flex';
+      if (okBtn) okBtn.focus();
+    });
+  }
 }

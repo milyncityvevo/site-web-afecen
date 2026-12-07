@@ -27,28 +27,8 @@
   <header class="header" id="header" role="banner">
     <div class="container header-container">
       <a href="../index.html" class="logo-link" aria-label="AFECEN Accueil">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="logo-svg" aria-hidden="true">
-          <defs>
-            <mask id="header-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" mask="url(#header-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#0A2D54" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <img src="../assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="brand-logo-img">
       </a>
-
-      <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
 
       <nav class="nav" id="nav" role="navigation">
         <ul class="nav-list">
@@ -63,6 +43,21 @@
         </ul>
         <a href="../contact/index.html" class="btn btn-outline-white nav-btn ripple-btn">Prendre RDV</a>
       </nav>
+
+      <div class="header-right">
+        <!-- Language Switcher Component -->
+        <div class="lang-switcher-header" role="group" aria-label="Changer de langue / Switch language">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-label="Passer en Français" title="Français">FR</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-label="Switch to English" title="English">EN</button>
+        </div>
+
+        <button class="burger" id="burger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -118,7 +113,7 @@
             <div class="pub-author">Auteur : Dr. Malick Dao, PhD</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport d\'excellence lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="L'impact de l'IA sur l'apprentissage organisationnel">PDF</button>
           </div>
         </article>
 
@@ -134,7 +129,7 @@
             <div class="pub-author">Auteur : Marc Delanoy & Consultants</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du guide d\'affaires lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="Réussir son implantation d'affaires au Canada">PDF</button>
           </div>
         </article>
 
@@ -150,7 +145,7 @@
             <div class="pub-author">Auteur : Cabinet AFECEN Conseils</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport logistique lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="La délocalisation logistique à l'ère post-crise">PDF</button>
           </div>
         </article>
 
@@ -166,7 +161,7 @@
             <div class="pub-author">Auteur : Eliana Mizeva (COO)</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du livre blanc éducatif lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="L'ingénierie éducative comme levier de rétention des talents">PDF</button>
           </div>
         </article>
 
@@ -182,7 +177,7 @@
             <div class="pub-author">Auteur : Consultants Opérations</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du manuel Lean lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="Optimiser son Lean Six Sigma pour le secteur tertiaire">PDF</button>
           </div>
         </article>
 
@@ -198,7 +193,7 @@
             <div class="pub-author">Auteur : Marc Delanoy & Équipe Finance</div>
           </div>
           <div class="pub-actions">
-            <button class="btn btn-primary ripple-btn" onclick="alert('Téléchargement du rapport comparatif lancé (Simulation).');">PDF</button>
+            <button type="button" class="btn btn-primary ripple-btn pub-download-btn" data-pub-title="Zurich face aux nouveaux hubs d'affaires d'Asie">PDF</button>
           </div>
         </article>
 
@@ -207,28 +202,101 @@
       <!-- Pagination Buttons (Handled via search.js) -->
       <div class="pagination"></div>
     </section>
+
+    <!-- BOÎTE DE DIALOGUE (MODAL TÉLÉCHARGEMENT PDF) -->
+    <div class="pub-modal-overlay" id="pub-download-modal" role="dialog" aria-modal="true" aria-labelledby="pub-modal-title" aria-hidden="true">
+      <div class="pub-modal-card">
+        <button type="button" class="pub-modal-close" id="pub-modal-close" aria-label="Fermer la boîte de dialogue">&times;</button>
+        
+        <div class="pub-modal-header">
+          <div class="pub-modal-icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3 class="pub-modal-title" id="pub-modal-title">Télécharger la publication</h3>
+          <p class="pub-modal-subtitle">Veuillez insérer votre adresse e-mail professionnelle. Le document PDF vous sera immédiatement envoyé par courriel.</p>
+        </div>
+
+        <div class="pub-modal-doc-box">
+          <span class="pub-modal-doc-label">Document sélectionné :</span>
+          <div class="pub-modal-doc-title" id="pub-modal-doc-name">—</div>
+        </div>
+
+        <form class="pub-modal-form" id="pub-download-form" novalidate>
+          <div class="pub-modal-field">
+            <label for="pub-modal-email" class="pub-modal-label">Adresse e-mail professionnelle *</label>
+            <div class="pub-modal-input-wrap">
+              <svg class="pub-modal-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <input type="email" id="pub-modal-email" class="pub-modal-input" placeholder="nom@entreprise.com" required autocomplete="email">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary ripple-btn pub-modal-submit-btn" id="pub-modal-submit">
+            <span>Envoyer la requête de téléchargement</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </form>
+
+        <div class="pub-modal-success-state" id="pub-modal-success" style="display: none;">
+          <div class="pub-modal-success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h4 class="pub-modal-success-title">Requête envoyée avec succès !</h4>
+          <p class="pub-modal-success-desc">Le document PDF a été transmis à l'adresse <strong id="pub-modal-sent-email"></strong>. Merci de consulter votre boîte de réception.</p>
+          <button type="button" class="btn btn-secondary ripple-btn pub-modal-ok-btn" id="pub-modal-ok">Fermer</button>
+        </div>
+
+        <div class="pub-modal-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Données protégées. Aucun spam, transmission confidentielle.</span>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- FOOTER -->
   <footer class="footer" role="contentinfo">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" class="footer-logo" aria-hidden="true">
-          <defs>
-            <mask id="footer-logo-mask">
-              <rect x="0" y="0" width="160" height="50" fill="white" />
-              <line x1="110" y1="50" x2="125" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="118" y1="50" x2="133" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="126" y1="50" x2="141" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="134" y1="50" x2="149" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="142" y1="50" x2="157" y2="-10" stroke="black" stroke-width="2.2" />
-              <line x1="150" y1="50" x2="165" y2="-10" stroke="black" stroke-width="2.2" />
-            </mask>
-          </defs>
-          <path d="M 10 38 A 70 33 0 0 1 150 38" fill="none" stroke="#DFBA6B" stroke-width="3" stroke-linecap="round" mask="url(#footer-logo-mask)" />
-          <text x="12" y="44" font-family="'Outfit', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AFECEN</text>
-        </svg>
+        <a href="../index.html" aria-label="AFECEN Accueil">
+          <img src="../assets/aistudio/afecen-logo_4a3717c5.jpg" alt="AFECEN Logo" class="footer-logo-img">
+        </a>
         <p>Cabinet premium d'ingénierie éducative, d'expertise globale et de conseils en stratégie organisationnelle. Présent sur 4 places financières et industrielles mondiales.</p>
+        <div class="footer-social-links" aria-label="Réseaux sociaux AFECEN">
+          <a href="https://x.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (anciennement Twitter) AFECEN" title="X (anciennement Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/afecen_" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram AFECEN" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn AFECEN" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
       </div>
 
       <div>
@@ -254,7 +322,7 @@
       <div>
         <h4>Bulletin Mensuel</h4>
         <p style="font-size: 0.85rem; margin-bottom: var(--spacing-sm);">Inscrivez-vous à notre revue d'actualités et d'analyses stratégiques.</p>
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci de votre inscription à notre newsletter d\'expertises !'); this.reset();">
+        <form class="newsletter-form" onsubmit="event.preventDefault(); if (window.showAfecenToast) window.showAfecenToast('Merci de votre inscription à notre newsletter d\'expertises !', 'Thank you for subscribing to our expertise newsletter!'); this.reset();">
           <div class="newsletter-group">
             <input type="email" class="newsletter-input" placeholder="revue@entreprise.com" aria-label="Adresse e-mail pour le bulletin" required>
             <button type="submit" class="newsletter-btn" aria-label="S'abonner">Go</button>
@@ -272,6 +340,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- FLOATING LANGUAGE SWITCHER ALONG PAGE -->
+  <div class="lang-switcher-floating" id="floating-lang-switcher" role="group" aria-label="Changer la langue / Switch language">
+    <button type="button" class="lang-btn active" data-lang="fr" title="Français" aria-label="Passer en Français">FR</button>
+    <button type="button" class="lang-btn" data-lang="en" title="English" aria-label="Switch to English">EN</button>
+  </div>
 
   <a href="#" class="back-to-top" id="back-to-top" aria-label="Revenir en haut">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
