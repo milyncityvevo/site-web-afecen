@@ -1,12 +1,5 @@
 /* AFECEN Core Main Entrypoint JS */
 
-// Execute immediately when DOM is accessible
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initApp);
-} else {
-  initApp();
-}
-
 function initApp() {
   initPreloader();
   initLanguageSwitcher();
@@ -943,5 +936,12 @@ function injectFloatingSwitcher() {
     <button type="button" class="lang-btn" data-lang="en" title="English" aria-label="Switch to English">EN</button>
   `;
   document.body.appendChild(div);
+}
+
+// Execute only after all dictionaries and helper functions are initialized
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initApp);
+} else {
+  initApp();
 }
 
